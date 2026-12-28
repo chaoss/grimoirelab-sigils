@@ -40,7 +40,7 @@ classifiers = [
 "Bug Tracker" = "https://github.com/chaoss/grimoirelab-sigils/issues"
 
 [tool.poetry.dependencies]
-python = "^3.10"
+python = "^3.11"
 
 [tool.poetry.group.dev.dependencies]
 
